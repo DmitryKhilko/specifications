@@ -108,14 +108,16 @@ nav = [
         ] },
     ] },
     { "Методика" = [
-        { "Глоссарий" = "methodology/glossary.md" },
-        { "Методика ведения требований" = "methodology/index.md" },
-        { "Виды функциональностей" = [
-            "methodology/kinds/index.md",
-            { "Список (LIST)" = "methodology/kinds/list.md" },
+        { "Методика ведения требований" = [
+            "methodology/index.md",
+            { "Глоссарий" = "methodology/glossary.md" },
+            { "Виды функциональностей" = [
+                "methodology/kinds/index.md",
+                { "Список (LIST)" = "methodology/kinds/list.md" },
+            ] },
+            { "Правила тест-дизайна" = "methodology/test-design.md" },
+            { "Каталог шагов" = "methodology/steps-catalog.md" },
         ] },
-        { "Правила тест-дизайна" = "methodology/test-design.md" },
-        { "Каталог шагов" = "methodology/steps-catalog.md" },
     ] },
     { "Архив" = "requirements-archive/index.md" },
 ]
