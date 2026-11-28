@@ -76,6 +76,6 @@
 
 Записи журналов изменений требований к продукту за последние 10 календарных дней.
 
-<table class="dash-changes"><thead><tr><th>Когда</th><th>Раздел</th><th>Версия</th><th>Файлы</th><th>Редактор</th></tr></thead><tbody><tr><td class="dash-when">26.11.2026 18:49</td><td>Справочник видов изделий</td><td><a href="https://github.com/DmitryKhilko/example-app-requirements-v3/commit/c8df10af85bde94aae81b06aaf4d58a88f96d8b6" target="_blank" rel="noopener">0.00.01</a></td><td>fr.md</td><td>Khilko Dmitry</td></tr></tbody></table>
+Изменений за этот период нет.
 
 <!-- END GENERATED DASHBOARD -->
