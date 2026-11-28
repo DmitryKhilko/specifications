@@ -14,7 +14,7 @@
 
 <small>[Открыть превью отдельно](previews/cover.html){target="_blank" rel="noopener"}</small>
 
-## Бренд {#brand}
+## Бренд {#brand .collapsed}
 
 ### Характер интерфейса {#identity}
 
@@ -105,7 +105,7 @@
 - Подпись фильтра выровнена с заголовком столбца: «Кол-во натиров для золотых изделий оптовой торговли»
   ([FR-PT-LIST-006](../../dict-product-type/sf-list/fr.md#fr-pt-list-006)).
 
-## Основы {#foundations}
+## Основы {#foundations .collapsed}
 
 ### Цвет {#colors}
 
@@ -365,7 +365,7 @@
 - **Высоты контролов:** `--control-sm` 28px, `--control-md` 36px, `--control-lg` 40px.
 - **Адаптивность:** минимальная ширина 1280px (desktop-first) — [Допущение].
 
-## Компоненты {#components}
+## Компоненты {#components .collapsed}
 
 У каждого компонента — живое превью и правила применения. Вёрстка превью — эталон: классы `ui-*` из
 `code/ui-kit.css`, значения только из `code/tokens.css`.
@@ -836,7 +836,7 @@
 
 Требования: [UI-G-TABLE-002](../sf-g-table/ui.md#ui-g-table-002).
 
-## Паттерны экранов {#patterns}
+## Паттерны экранов {#patterns .collapsed}
 
 ### Экран справочника {#dictionary-screen}
 
@@ -917,7 +917,7 @@
 
 Состояния и тексты закреплены в [UI-G-TABLE-002](../sf-g-table/ui.md#ui-g-table-002).
 
-## Правила вёрстки для ИИ-агентов {#ai-rules}
+## Правила вёрстки для ИИ-агентов {#ai-rules .collapsed}
 
 1. **Только токены.** Не задавайте цвета, отступы, размеры и тени литералами: используйте переменные из
    `code/tokens.css`. Новый цвет или размер сначала добавляется в `code/tokens.json`.
