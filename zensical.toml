@@ -108,8 +108,8 @@ nav = [
         ] },
     ] },
     { "Методика" = [
-        "methodology/index.md",
         { "Глоссарий" = "methodology/glossary.md" },
+        { "Методика ведения требований" = "methodology/index.md" },
         { "Виды функциональностей" = [
             "methodology/kinds/index.md",
             { "Список (LIST)" = "methodology/kinds/list.md" },

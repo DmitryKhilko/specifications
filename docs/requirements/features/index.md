@@ -31,7 +31,7 @@
 
 ## Требует внимания {#dash-attention .collapsed}
 
-Групп с замечаниями: 1, замечаний: 23.
+Групп с замечаниями: 2, замечаний: 25.
 
 <details class="success dash-check"><summary>SF без функциональных требований (FR)<span class="dash-ok">Замечаний нет</span></summary></details>
 
@@ -70,7 +70,13 @@
 
 </details>
 
-<details class="success dash-check"><summary>Битые ссылки (ведут на несуществующий файл или раздел)<span class="dash-ok">Замечаний нет</span></summary></details>
+<details class="warning dash-check" open markdown>
+<summary>Битые ссылки (ведут на несуществующий файл или раздел)<span class="dash-count">2</span></summary>
+
+- [Справочник видов изделий](dict-product-type/index.md#f-pt-deviations): `roles` → `../../business-context/glossary.md#roles`
+- [Глобальные требования → SR (sr.md)](global/sr/sr.md#sr-002-assumptions): `roles` → `../../../business-context/glossary.md#roles`
+
+</details>
 
 ## Последние изменения {#dash-changes .collapsed}
 
