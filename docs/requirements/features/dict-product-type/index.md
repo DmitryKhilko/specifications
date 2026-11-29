@@ -2,8 +2,8 @@
 priority: "must"
 status: "в работе"
 order: 10
-version: "0.00.02"
-version_datetime: "29.11.2026 12:39:59"
+version: "0.00.03"
+version_datetime: "29.11.2026 12:54:52"
 editor: "Dmitry Khilko"
 task_id:
 release_id: 
@@ -14,6 +14,7 @@ release_date:
 
 ## Журнал изменений {#change-history .collapsed}
 
+- [Версия 0.00.03 (29.11.2026 12:54:52; dr.md)](https://github.com/DmitryKhilko/specifications/commit/caedac19419995964a8a27fabf1274bb24fb173e){target="_blank" rel="noopener"}. Редактор: Dmitry Khilko
 - [Версия 0.00.02 (29.11.2026 12:39:59; dr.md)](https://github.com/DmitryKhilko/specifications/commit/cb5dcdd236a765bbf10fc65c05578720367a2fc5){target="_blank" rel="noopener"}. Редактор: Dmitry Khilko
 - [Версия 0.00.01 (29.11.2026 12:34:20; dr.md)](https://github.com/DmitryKhilko/specifications/commit/a7724545913e77b9c155cb29ea4c5c17fde2c08c){target="_blank" rel="noopener"}. Редактор: Dmitry Khilko
 
