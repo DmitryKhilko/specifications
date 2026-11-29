@@ -16,7 +16,7 @@ skinparam linetype ortho
 entity "dict_product_type\nСправочник видов изделий" as dict_product_type {
     * pk : UUID <<PK>> -- уникальный идентификатор записи
     --
-    * name : VARCHAR(150) -- наименование изделия
+    * name_nominative : VARCHAR(150) -- наименование изделия
     * product_group : ENUM(JEWELRY, WEIGHT_PRODUCTS, WATCH_CASES) -- тип изделия
     --
     * default_streak_count : DECIMAL(5,2) -- базовое количество натиров
