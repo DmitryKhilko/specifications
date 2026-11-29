@@ -31,7 +31,7 @@
 
 ## Требует внимания {#dash-attention .collapsed}
 
-Групп с замечаниями: 2, замечаний: 27.
+Групп с замечаниями: 2, замечаний: 25.
 
 <details class="success dash-check"><summary>SF без функциональных требований (FR)<span class="dash-ok">Замечаний нет</span></summary></details>
 
@@ -71,12 +71,10 @@
 </details>
 
 <details class="warning dash-check" open markdown>
-<summary>Битые ссылки (ведут на несуществующий файл или раздел)<span class="dash-count">4</span></summary>
+<summary>Битые ссылки (ведут на несуществующий файл или раздел)<span class="dash-count">2</span></summary>
 
 - [Справочник видов изделий](dict-product-type/index.md#f-pt-deviations): `roles` → `../../business-context/glossary.md#roles`
 - [Глобальные требования → SR (sr.md)](global/sr/sr.md#sr-002-assumptions): `roles` → `../../../business-context/glossary.md#roles`
-- [requirements/features/index.md](index.md#dash-attention): `dict-product-type/dr.md#dr-pt-001-questions`
-- [requirements/features/index.md](index.md#dash-attention): `dict-product-type/dr.md#dr-pt-001-assumptions`
 
 </details>
 
@@ -84,6 +82,6 @@
 
 Записи журналов изменений требований к продукту за последние 10 календарных дней.
 
-<table class="dash-changes"><thead><tr><th>Когда</th><th>Раздел</th><th>Версия</th><th>Файлы</th><th>Редактор</th></tr></thead><tbody><tr><td class="dash-when">29.11.2026 12:34</td><td>Справочник видов изделий</td><td><a href="https://github.com/DmitryKhilko/specifications/commit/a7724545913e77b9c155cb29ea4c5c17fde2c08c" target="_blank" rel="noopener">0.00.01</a></td><td>dr.md</td><td>Dmitry Khilko</td></tr></tbody></table>
+<table class="dash-changes"><thead><tr><th>Когда</th><th>Раздел</th><th>Версия</th><th>Файлы</th><th>Редактор</th></tr></thead><tbody><tr><td class="dash-when">29.11.2026 12:39</td><td>Справочник видов изделий</td><td><a href="https://github.com/DmitryKhilko/specifications/commit/cb5dcdd236a765bbf10fc65c05578720367a2fc5" target="_blank" rel="noopener">0.00.02</a></td><td>dr.md</td><td>Dmitry Khilko</td></tr><tr><td class="dash-when">29.11.2026 12:34</td><td>Справочник видов изделий</td><td><a href="https://github.com/DmitryKhilko/specifications/commit/a7724545913e77b9c155cb29ea4c5c17fde2c08c" target="_blank" rel="noopener">0.00.01</a></td><td>dr.md</td><td>Dmitry Khilko</td></tr></tbody></table>
 
 <!-- END GENERATED DASHBOARD -->
