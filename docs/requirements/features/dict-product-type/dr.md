@@ -36,7 +36,7 @@ entity "dict_product_type\nСправочник видов изделий" as di
 | Поле | Тип | Ограничения | Описание |
 | :--- | :--- | :--- | :--- |
 | `pk` | UUID | Формирует система, не меняется | Идентификатор записи |
-| `name` | VARCHAR(150) | Хранится без пробелов по краям, не пустое, до 150 символов | Наименование изделия |
+| `name_nominative` | VARCHAR(150) | Хранится без пробелов по краям, не пустое, до 150 символов | Наименование изделия |
 | `product_group` | ENUM | Одно из значений таблицы подраздела "Значения `product_group`"  | Тип изделия |
 | `default_streak_count` | DECIMAL(5,2) | > 0, ≤ 999.99, до 2 знаков после точки | Базовое количество натиров |
 | `wholesale_gold_streak_count` | DECIMAL(5,2) | > 0, ≤ 999.99, до 2 знаков после точки | Количество натиров для золотых изделий оптовой торговли |
@@ -79,12 +79,12 @@ entity "dict_product_type\nСправочник видов изделий" as di
 
 | Индекс | Поля | Назначение |
 | :--- | :--- | :--- |
-| `ux_dict_product_type_name_group` | `lower(name)`, `product_group` | Уникальный: наименование в типе |
+| `ux_dict_product_type_name_group` | `lower(name_nominative)`, `product_group` | Уникальный: наименование в типе |
 | `ix_dict_product_type_created_at` | `created_at`, `pk` | Порядок списка по умолчанию |
-| `ix_dict_product_type_name_trgm` | `name` (триграммный) | Поиск по вхождению подстроки |
+| `ix_dict_product_type_name_trgm` | `name_nominative` (триграммный) | Поиск по вхождению подстроки |
 | `ix_dict_product_type_group_active` | `product_group`, `is_active` | Фильтры по типу и статусу |
 
-Уникальный индекс по `lower(name)` используется и для сортировки по наименованию.
+Уникальный индекс по `lower(name_nominative)` используется и для сортировки по наименованию.
 
 ### Тестовый набор {#dr-pt-001-fixture .collapsed}
 
