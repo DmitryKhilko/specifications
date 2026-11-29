@@ -2,9 +2,9 @@
 priority: "must"
 status: "в работе"
 order: 10
-version: "0.00.00"
-version_datetime: ""
-editor: "Khilko Dmitry"
+version: "0.00.01"
+version_datetime: "29.11.2026 12:34:20"
+editor: "Dmitry Khilko"
 task_id:
 release_id: 
 release_date: 
@@ -14,7 +14,7 @@ release_date:
 
 ## Журнал изменений {#change-history .collapsed}
 
-- Записей пока нет.
+- [Версия 0.00.01 (29.11.2026 12:34:20; dr.md)](https://github.com/DmitryKhilko/specifications/commit/a7724545913e77b9c155cb29ea4c5c17fde2c08c){target="_blank" rel="noopener"}. Редактор: Dmitry Khilko
 
 ## F-PT. Справочник видов изделий {#f-pt .collapsed}
 
